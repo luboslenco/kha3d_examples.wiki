@@ -6,4 +6,4 @@ If you have never heard of this Haxe & Kha thing, know this - it allows you to d
 
 We will be closely following excellent [opengl-tutorial.org](http://www.opengl-tutorial.org) for theory parts, but a clean Kha implementation is built for every tutorial. Let's get started!
 
-Tutorials are listed in the pages menu to the right.
+Tutorials are listed in the *Pages* menu to the right.
